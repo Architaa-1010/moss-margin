@@ -1,0 +1,56 @@
+body {
+  background: linear-gradient(135deg, #0f2c26, #1e4d3a);
+  font-family: Arial;
+  color: white;
+}
+
+.quiz-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #75ac84;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #9ed1b0;
+}
+.progress{
+font-size:14px;
+color:#ccc;
+margin-bottom:10px;
+}
+
+.option-btn{
+margin:10px 0;
+padding:10px;
+width:100%;
+border:none;
+border-radius:6px;
+background:#70c270;
+color:white;
+cursor:pointer;
+transition:0.2s;
+}
+
+.option-btn:hover{
+background:#4c9438;
+transform:scale(1.03);
+}
